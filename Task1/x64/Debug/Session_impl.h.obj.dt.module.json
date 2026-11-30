@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Task1\\x64\\Debug\\Session_impl.obj",
+            "outputs": [
+                "Task1\\x64\\Debug\\Session_impl.h.obj.dt.module.json",
+                "Task1\\x64\\Debug\\Session_impl.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
